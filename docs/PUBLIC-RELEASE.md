@@ -5,7 +5,7 @@
 | Track | Where | Rules |
 |-------|--------|-------|
 | **Local / lab** | Operator machines + private testbed | Densify, dual-Z, scale harness, WIP mobile |
-| **Public** | [`AdventureNLearn/LPINv3`](https://github.com/AdventureNLearn/LPINv3) | OPSEC clean, product seed only, portable, MIT |
+| **Public** | [`AdventureNLearn/LPINv3`](https://github.com/AdventureNLearn/LPINv3) | OPSEC clean, product seed only, portable, scoped MITNC-1.0; retained MIT grants |
 
 ## Fork quickstart
 
