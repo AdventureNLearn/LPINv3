@@ -1,6 +1,7 @@
 {
   "name": "lpin-v3",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE-MITNC",
   "sideEffects": false,
   "type": "module",
   "overrides": {
