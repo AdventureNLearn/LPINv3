@@ -1,6 +1,6 @@
 # Acknowledgments
 
-LPINv3 is open source (MIT). This file credits the people and projects that make the suite possible. Product copy stays plain field language; deeper license text lives here and in dependency packages.
+LPINv3 is source-available under [MITNC-1.0](LICENSE-MITNC) for eligible original material; existing MIT grants remain valid. MITNC-1.0 applies only to eligible original software and documentation to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned material, upstream licenses, dependencies, geographic datasets, third-party notices and user-owned project data retain their existing rights and restrictions. Confidential and private lab material is excluded. Existing governance, OPSEC, device-local privacy and release approval safeguards remain unchanged. This file credits the people and projects that make the suite possible. Product copy stays plain field language; deeper license text lives here and in dependency packages.
 
 ## Product stance
 
